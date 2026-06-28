@@ -1,0 +1,9 @@
+export enum Days {
+    MONDAY = "segunda-feira",
+    TUESDAY = "terça-feira",
+    WEDNESDAY = "quarta-feira",
+    THURSDAY = "quinta-feira",
+    FRIDAY = "sexta-feira",
+    SATURDAY = "sábado",
+    SUNDAY = "domingo"
+}

@@ -1,0 +1,19 @@
+import { Day } from "../AbstractDay.js";
+import { Days } from "../Enums/DayEnum.js";
+import { Priority} from "../Enums/PriorityEnum.js";
+import type { DayStrategy } from "./interface/dayStrategy.js";
+
+export class Tuesday extends Day implements DayStrategy{
+
+    constructor(priority: Priority = Priority.LOW, info: string = "")
+    {
+        super(info)
+        this.name = Days.TUESDAY
+        this.priority = priority
+    
+    }
+    Task(): void{
+        const project = this.info ?? "Projeto sem nome"
+        console.log(`Revisar o progresso do projeto "${project}" realizado até aqui`);
+    }
+}
